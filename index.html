@@ -3,340 +3,702 @@
 
 <head>
     <meta charset="UTF-8">
-
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Md. Saiful Islam | Portfolio</title>
+    <title>Md. Saiful Islam | CSE Student & Aspiring Data Scientist</title>
 
-    <!-- CSS -->
+<link rel="icon" type="image/x-icon" href="image/profile.jpg">
+
+    <meta name="description"
+        content="Md. Saiful Islam - CSE Student at East West University. Passionate about Data Science, Machine Learning and Web Development.">
+    <meta name="keywords"
+        content="Md. Saiful Islam, CSE, East West University, Data Science, Machine Learning, Web Developer, Portfolio">
+    <meta name="author" content="Md. Saiful Islam">
+
+    <meta property="og:title" content="Md. Saiful Islam | Portfolio">
+    <meta property="og:description"
+        content="CSE Student | Aspiring Data Scientist | ML Enthusiast">
+    <meta property="og:image" content="image/profile.jpg">
+    <meta property="og:type" content="website">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
+    <!-- ================= CUSTOM CURSOR ================= -->
+    <div class="cursor-dot" id="cursorDot"></div>
+    <div class="cursor-ring" id="cursorRing"></div>
+
+
     <!-- ================= NAVBAR ================= -->
+    <nav>
+        <a href="#home" class="logo">
+            <span class="logo-circle">S</span>
+            <span class="logo-name">Saiful Islam</span>
+        </a>
 
-    <header>
-        <nav class="navbar">
+        <ul class="nav-menu" id="navMenu">
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#skills" class="nav-link">Skills</a></li>
+            <li><a href="#projects" class="nav-link">Projects</a></li>
+            <li><a href="#education" class="nav-link">Education</a></li>
+            <li><a href="#certificates" class="nav-link">Certificates</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
 
-            <div class="logo">
-                Saiful<span>.</span>
-            </div>
+        <a href="#contact" class="nav-contact">
+            <i class="fas fa-envelope"></i> Get in Touch
+        </a>
 
-            <ul class="nav-links">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#education">Education</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-            <button id="theme-toggle" class="theme-btn">☀️</button>
-
-        </nav>
-    </header>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+            <i class="fas fa-bars"></i>
+        </button>
+    </nav>
 
 
-    <!-- ================= HOME ================= -->
-
+    <!-- ================= HOME / HERO ================= -->
     <section id="home" class="hero">
 
         <div class="hero-text">
 
-            <p class="hello">
-                Hello, I'm
-            </p>
+            <div class="hero-badge">
+                <span class="dot"></span>
+                Available for collaborations
+            </div>
 
             <h1>
-                Md. Saiful Islam
+                Md. Saiful <span>Islam</span>
             </h1>
 
-            <p>
-    I'm a <span id="typing-text"></span>
-</p>
+            <p class="hero-role">
+                CSE STUDENT · DATA SCIENTIST · ML ENTHUSIAST
+            </p>
 
-            <p>
-                I am passionate about programming, data science,
-                machine learning and building meaningful digital solutions.
+            <p class="hero-typing">
+                I'm a <span id="typing-text"></span>
+            </p>
+
+            <p class="hero-desc">
+                Building <strong>intelligent systems</strong> using machine learning
+                and data science for real-world impact. Curious about everything
+                that intersects intelligence, data, and the planet.
             </p>
 
             <div class="hero-buttons">
+    <a href="#projects" class="btn primary-btn">
+        View Projects <i class="fas fa-arrow-up-right-from-square"></i>
+    </a>
+    <a href="#contact" class="btn secondary-btn">
+        <i class="fas fa-envelope"></i> Contact
+    </a>
+</div>
 
-                <a href="#projects" class="btn">
-                    View Projects
+            <div class="hero-socials">
+                <a href="https://linkedin.com/in/YOUR-LINKEDIN"
+                   target="_blank" rel="noopener noreferrer"
+                   aria-label="LinkedIn">
+                    <i class="fab fa-linkedin-in"></i>
                 </a>
 
-                <a href="#contact" class="btn secondary-btn">
-                    Contact Me
+                <a href="https://github.com/saiful1103"
+                   target="_blank" rel="noopener noreferrer"
+                   aria-label="GitHub">
+                    <i class="fab fa-github"></i>
                 </a>
 
+                <a href="mailto:saiful.tarif03@gmail.com" aria-label="Email">
+                    <i class="fas fa-envelope"></i>
+                </a>
+
+                <a href="https://twitter.com/YOUR-TWITTER"
+                   target="_blank" rel="noopener noreferrer"
+                   aria-label="Twitter">
+                    <i class="fab fa-x-twitter"></i>
+                </a>
             </div>
 
         </div>
 
 
-        <!-- ================= PROFILE PHOTO ================= -->
+        <div class="hero-image-wrap">
+            <div class="hero-glow glow-1"></div>
+            <div class="hero-glow glow-2"></div>
 
-        <div class="hero-image">
+            <div class="hero-image">
+                <img src="image/profile.jpg" alt="Md. Saiful Islam">
+            </div>
 
-            <img src="image/profile.jpg" alt="Md. Saiful Islam">
-
+            <div class="location-badge">
+                <i class="fas fa-location-dot"></i>
+                <div>
+                    <span>Dhaka,</span>
+                    <strong>Bangladesh</strong>
+                </div>
+            </div>
         </div>
 
     </section>
 
 
     <!-- ================= ABOUT ================= -->
-
-    <section id="about"></section>
     <section id="about" class="about">
-    <div class="section-title">
-        <h2>About Me</h2>
-        <p>Get to know me</p>
-    </div>
+        <div class="section-title">
+            <h2>About Me</h2>
+            <p>Get to know me</p>
+        </div>
 
-    <div class="about-content">
+        <div class="about-content">
+            <div class="about-text">
+                <h3>I'm Md. Saiful Islam</h3>
 
-        <div class="about-text">
-            <h3>I'm Md. Saiful Islam</h3>
+                <p>
+                    I am a Computer Science and Engineering student at
+                    East West University with a strong interest in
+                    Data Science, Machine Learning, and Web Development.
+                </p>
 
-            <p>
-                I am a Computer Science and Engineering student at
-                East West University with a strong interest in
-                Data Science, Machine Learning, and Web Development.
-            </p>
+                <p>
+                    I enjoy learning new technologies, solving programming
+                    problems, and building practical projects that can
+                    solve real-world problems.
+                </p>
 
-            <p>
-                I enjoy learning new technologies, solving programming
-                problems, and building practical projects that can
-                solve real-world problems.
-            </p>
+                <p>
+                    My goal is to continuously improve my technical skills
+                    and build a successful career in the field of
+                    Data Science and Artificial Intelligence.
+                </p>
 
-            <p>
-                My goal is to continuously improve my technical skills
-                and build a successful career in the field of
-                Data Science and Artificial Intelligence.
-            </p>
-
-            <div class="about-info">
-                <div>
-                    <strong>Name:</strong>
-                    <span>Md. Saiful Islam</span>
-                </div>
-
-                <div>
-                    <strong>Degree:</strong>
-                    <span>B.Sc. in CSE</span>
-                </div>
-
-                <div>
-                    <strong>University:</strong>
-                    <span>East West University</span>
-                </div>
-
-                <div>
-                    <strong>Interest:</strong>
-                    <span>Data Science & AI</span>
+                <div class="about-info">
+                    <div>
+                        <strong>Name:</strong>
+                        <span>Md. Saiful Islam</span>
+                    </div>
+                    <div>
+                        <strong>Degree:</strong>
+                        <span>B.Sc. in CSE</span>
+                    </div>
+                    <div>
+                        <strong>University:</strong>
+                        <span>East West University</span>
+                    </div>
+                    <div>
+                        <strong>Interest:</strong>
+                        <span>Data Science & AI</span>
+                    </div>
                 </div>
             </div>
         </div>
-
-    </div>
-</section>
+    </section>
 
 
     <!-- ================= SKILLS ================= -->
-
     <section id="skills" class="skills">
-
-    <div class="section-title">
-        <h2>My Skills</h2>
-        <p>Technologies I work with</p>
-    </div>
-
-    <div class="skills-container">
-
-        <div class="skill-card">
-            <h3>Python</h3>
-            <p>Programming & Data Science</p>
+        <div class="section-title">
+            <h2>My Skills</h2>
+            <p>Technologies I work with</p>
         </div>
 
-        <div class="skill-card">
-            <h3>C / C++</h3>
-            <p>Problem Solving & Algorithms</p>
+       <div class="skills-container">
+            <div class="skill-card">
+                <i class="fab fa-python skill-icon"></i>
+                <h3>Python</h3>
+                <p>Programming & Data Science</p>
+            </div>
+            <div class="skill-card">
+                <i class="fas fa-code skill-icon"></i>
+                <h3>C / C++</h3>
+                <p>Problem Solving & Algorithms</p>
+            </div>
+            <div class="skill-card">
+                <i class="fab fa-html5 skill-icon"></i>
+                <h3>HTML & CSS</h3>
+                <p>Web Design & Development</p>
+            </div>
+            <div class="skill-card">
+                <i class="fab fa-js skill-icon"></i>
+                <h3>JavaScript</h3>
+                <p>Interactive Web Development</p>
+            </div>
+            <div class="skill-card">
+                <i class="fas fa-brain skill-icon"></i>
+                <h3>Machine Learning</h3>
+                <p>ML Models & Prediction</p>
+            </div>
+            <div class="skill-card">
+                <i class="fas fa-chart-pie skill-icon"></i>
+                <h3>Data Science</h3>
+                <p>Data Analysis & Visualization</p>
+            </div>
+            <div class="skill-card">
+                <i class="fas fa-database skill-icon"></i>
+                <h3>MySQL</h3>
+                <p>Database Management</p>
+            </div>
+            <div class="skill-card">
+                <i class="fab fa-git-alt skill-icon"></i>
+                <h3>Git & GitHub</h3>
+                <p>Version Control</p>
+            </div>
         </div>
+    </section>
 
-        <div class="skill-card">
-            <h3>HTML & CSS</h3>
-            <p>Web Design & Development</p>
-        </div>
-
-        <div class="skill-card">
-            <h3>JavaScript</h3>
-            <p>Interactive Web Development</p>
-        </div>
-
-        <div class="skill-card">
-            <h3>Machine Learning</h3>
-            <p>ML Models & Prediction</p>
-        </div>
-
-        <div class="skill-card">
-            <h3>Data Science</h3>
-            <p>Data Analysis & Visualization</p>
-        </div>
-
-        <div class="skill-card">
-            <h3>MySQL</h3>
-            <p>Database Management</p>
-        </div>
-
-        <div class="skill-card">
-            <h3>Git & GitHub</h3>
-            <p>Version Control</p>
-        </div>
-
-    </div>
-
-</section>
 
     <!-- ================= PROJECTS ================= -->
-
     <section id="projects" class="projects">
+        <div class="section-title">
+            <h2>My Projects</h2>
+            <p>Some of my recent work</p>
+        </div>
 
-    <div class="section-title">
-        <h2>My Projects</h2>
-        <p>Some of my recent work</p>
+        <div class="project-filters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="ml">Machine Learning / AI</button>
+            <button class="filter-btn" data-filter="web">Web Dev</button>
+            <button class="filter-btn" data-filter="core">C++ & DSA</button>
+        </div>
+
+        <div class="projects-container">
+
+            <div class="project-card">
+                <div class="project-image">
+                    <div class="project-image-placeholder">
+                        <span>🩸</span>
+                    </div>
+                </div>
+
+                <div class="project-content">
+                    <h3>BloodBridge</h3>
+                    <p>
+                        A blood bank management system designed to connect
+                        blood donors with people who need blood.
+                    </p>
+                    <div class="project-tech">
+                        <span>C++</span>
+                        <span>MySQL</span>
+                    </div>
+                    <div class="project-buttons">
+                        <a href="#" class="project-btn">View Project</a>
+                        <a href="https://github.com/saiful1103"
+                           class="project-github"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            GitHub ↗
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">
+                    <div class="project-image-placeholder">
+                        <span>🌿</span>
+                    </div>
+                </div>
+
+                <div class="project-content">
+                    <h3>Tea Leaf Disease Detection</h3>
+                    <p>
+                        A deep learning project that detects diseases in
+                        tea leaves using image classification.
+                    </p>
+                    <div class="project-tech">
+                        <span>Python</span>
+                        <span>TensorFlow</span>
+                        <span>Deep Learning</span>
+                    </div>
+                    <div class="project-buttons">
+                        <a href="#" class="project-btn">View Project</a>
+                        <a href="https://github.com/saiful1103"
+                           class="project-github"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            GitHub ↗
+                        </a>
+                    </div>
+                </div>
+            </div>
+<!-- =========================
+     GITHUB PROFILE ANALYZER
+========================= -->
+
+<div class="project-card github-project-card">
+
+    <!-- GitHub Floating Logo -->
+    <div class="github-logo-badge">
+        <i class="fab fa-github"></i>
     </div>
 
-    <div class="projects-container">
-
-        <div class="project-card">
-            <div class="project-content">
-                
-                <h3>BloodBridge</h3>
-                <p>
-                    A blood bank management project designed to
-                    connect blood donors and people who need blood.
-                </p>
-
-                <div class="project-tech">
-                    <span>C++</span>
-                    <span>MySQL</span>
-                </div>
-
-                <a href="#" class="project-btn">View Project</a>
-            </div>
+    <!-- Project Image -->
+    <div class="project-image github-project-image">
+        <div class="project-image-placeholder">
+            <i class="fab fa-github"></i>
         </div>
 
-        <div class="project-card">
-            <div class="project-content">
-                <h3>Tea Leaf Disease Detection</h3>
-                <p>
-                    A deep learning project for detecting diseases
-                    in tea leaves using image classification.
-                </p>
+        <!-- Small Live Badge -->
+        <span class="project-live-badge">
+            <span class="live-dot"></span>
+            Live
+        </span>
+    </div>
 
-                <div class="project-tech">
-                    <span>Python</span>
-                    <span>TensorFlow</span>
-                    <span>Deep Learning</span>
-                </div>
+    <!-- Project Content -->
+    <div class="project-content">
 
-                <a href="#" class="project-btn">View Project</a>
-            </div>
+        <span class="project-category">
+            GitHub Developer Tool
+        </span>
+
+        <h3>GitHub Profile Analyzer</h3>
+
+        <p>
+            A modern web application that analyzes GitHub profiles
+            and presents profile, repository, follower and activity
+            statistics in a clean and interactive interface.
+        </p>
+
+        <!-- Technologies -->
+        <div class="project-tech">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>GitHub API</span>
         </div>
 
-        <div class="project-card">
-            <div class="project-content">
-                <h3>Dictionary Using BST</h3>
-                <p>
-                    A dictionary application developed using
-                    Binary Search Tree to efficiently store and
-                    search words.
-                </p>
+        <!-- Buttons -->
+        <div class="project-buttons">
 
-                <div class="project-tech">
-                    <span>C++</span>
-                    <span>BST</span>
-                    <span>Data Structure</span>
-                </div>
+            <a href="https://github-profile-analyzer-fzeq.onrender.com/"
+               class="project-btn github-view-btn"
+               target="_blank"
+               rel="noopener noreferrer">
 
-                <a href="#" class="project-btn">View Project</a>
-            </div>
+                <i class="fas fa-external-link-alt"></i>
+                View Project
+
+            </a>
+
         </div>
 
     </div>
 
-</section>
+</div>
+        <div class="project-buttons">
+
+            <a href="https://github-profile-analyzer-fzeq.onrender.com/"
+               class="project-btn"
+               target="_blank"
+               rel="noopener noreferrer">
+                View Project ↗
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+            <div class="project-card">
+                <div class="project-image">
+                    <div class="project-image-placeholder">
+                        <span>📖</span>
+                    </div>
+                </div>
+
+                <div class="project-content">
+                    <h3>Dictionary Using BST</h3>
+                    <p>
+                        A dictionary application developed using Binary
+                        Search Tree to efficiently store and search words.
+                    </p>
+                    <div class="project-tech">
+                        <span>C++</span>
+                        <span>BST</span>
+                        <span>Data Structure</span>
+                    </div>
+                    <div class="project-buttons">
+                        <a href="#" class="project-btn">View Project</a>
+                        <a href="https://github.com/saiful1103"
+                           class="project-github"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            GitHub ↗
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
 
 
     <!-- ================= EDUCATION ================= -->
-
     <section id="education" class="education">
+        <div class="section-title">
+            <h2>Education</h2>
+            <p>My academic journey</p>
+        </div>
 
-    <div class="section-title">
-        <h2>Education</h2>
-        <p>My academic journey</p>
-    </div>
+        <div class="education-card university-card">
+            <div class="university-logo">
+                <img src="image/ewu-logo.png" alt="East West University Logo">
+            </div>
 
-    <div class="education-card">
-        <h3>B.Sc. in Computer Science & Engineering</h3>
-        <h4>East West University</h4>
-        <p>
-            Currently pursuing my undergraduate degree in
-            Computer Science and Engineering.
-        </p>
-        <span>Dhaka, Bangladesh</span>
-    </div>
+            <div class="university-content">
+                <h3>B.Sc. in Computer Science & Engineering</h3>
+                <h4>East West University</h4>
 
-</section>
+                <div class="university-details">
+                    <div class="university-detail">
+                        <i class="fas fa-location-dot"></i>
+                        <span>Dhaka 1212</span>
+                    </div>
+                    <div class="university-line"></div>
+                    <div class="university-detail">
+                        <i class="fas fa-calendar-days"></i>
+                        <span>2023 — Present</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="education-card hsc-card">
+            <div class="hsc-logo">
+                <img src="image/dania-college-logo.jpg" alt="Dania College Logo">
+            </div>
+
+            <div class="hsc-content">
+                <h3>Dania College</h3>
+                <h4>Higher Secondary Certificate (HSC) in Science</h4>
+
+                <div class="hsc-gpa">
+                    <i class="fas fa-graduation-cap"></i>
+                    <span>GPA: 5.00</span>
+                </div>
+
+                <div class="hsc-details">
+                    <div class="hsc-detail">
+                        <i class="fas fa-location-dot"></i>
+                        <span>Dhaka 1236</span>
+                    </div>
+                    <div class="hsc-line"></div>
+                    <div class="hsc-detail">
+                        <i class="fas fa-calendar-days"></i>
+                        <span>Session: 2020 – 21</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ================= CERTIFICATES ================= -->
+    <section id="certificates" class="certificates">
+        <div class="section-title">
+            <h2>Certificates</h2>
+            <p>My learning and achievements</p>
+        </div>
+
+        <div class="certificates-container">
+            <div class="certificate-card">
+                <div class="certificate-image">
+                    <div class="certificate-placeholder">
+                        <span>🏆</span>
+                    </div>
+                </div>
+
+                <div class="certificate-content">
+                    <h3>My Certificate</h3>
+                    <p class="certificate-issuer">
+                        Certificate details will be added soon.
+                    </p>
+                    <p class="certificate-date">📅 2026</p>
+                    <a href="#" class="certificate-btn">View Certificate ↗</a>
+                </div>
+            </div>
+        </div>
+    </section>
 
 
     <!-- ================= CONTACT ================= -->
-<section id="contact" class="contact">
-
-    <div class="section-title">
-        <h2>Contact Me</h2>
-        <p>Let's connect and work together</p>
-    </div>
-
-    <div class="contact-container">
-
-        <div class="contact-card">
-            <h3>Email</h3>
-            <p>saiful.tarif03@gmail.com</p>
+    <section id="contact" class="contact">
+        <div class="section-title">
+            <h2>Get in Touch</h2>
+            <p>I'd love to hear from you. Send me a message!</p>
         </div>
 
-        <div class="contact-card">
-            <h3>GitHub</h3>
-            <p>github.com/yourusername</p>
+        <div class="contact-container">
+
+            <div class="contact-left">
+                <div class="contact-card">
+                    <h3>Contact Information</h3>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div>
+                            <span>Email</span>
+                            <p>saiful.tarif03@gmail.com</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-location-dot"></i>
+                        </div>
+                        <div>
+                            <span>Location</span>
+                            <p>Dhaka, Bangladesh</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-card follow-card">
+                    <h3>Follow Me</h3>
+
+                    <div class="social-grid">
+                        <a href="https://github.com/saiful1103"
+                           class="social-btn"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            <i class="fab fa-github"></i>
+                            <span>GitHub</span>
+                        </a>
+
+                        <a href="https://linkedin.com/in/YOUR-LINKEDIN"
+                           class="social-btn"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            <i class="fab fa-linkedin"></i>
+                            <span>LinkedIn</span>
+                        </a>
+
+                        <a href="https://twitter.com/YOUR-TWITTER"
+                           class="social-btn"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            <i class="fab fa-x-twitter"></i>
+                            <span>Twitter</span>
+                        </a>
+
+                        <a href="mailto:saiful.tarif03@gmail.com" 
+                        class="social-btn">
+                            <i class="fas fa-envelope"></i>
+                            <span>Email</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-form-card">
+                <form id="contactForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name"
+                                   placeholder="Your name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email"
+                                   placeholder="your.email@example.com" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject"
+                               placeholder="What's this about?" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="6"
+                                  placeholder="Your message..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="send-btn">
+                        Send Message
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+
+                    <p id="formStatus" class="form-status"></p>
+                </form>
+            </div>
+
         </div>
-
-        <div class="contact-card">
-            <h3>LinkedIn</h3>
-            <p>linkedin.com/in/yourusername</p>
-        </div>
-
-    </div>
-
-</section>
+    </section>
 
 
     <!-- ================= FOOTER ================= -->
+    <footer class="footer">
+        <div class="footer-content">
+            <h2>Saiful<span>.</span></h2>
 
-    <footer>
+            <p class="footer-tagline">
+                CSE Student | Aspiring Data Scientist | Machine Learning Enthusiast
+            </p>
 
-        <p>
-            © 2026 Md. Saiful Islam. All Rights Reserved.
-        </p>
+            <div class="footer-social">
+                <a href="https://github.com/saiful1103"
+                   aria-label="GitHub"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    <i class="fab fa-github"></i>
+                </a>
 
+                <a href="https://linkedin.com/in/YOUR-LINKEDIN"
+                   aria-label="LinkedIn"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+
+                <a href="mailto:saiful.tarif03@gmail.com" aria-label="Email">
+                    <i class="fas fa-envelope"></i>
+                </a>
+            </div>
+
+            <div class="footer-line"></div>
+
+            <p class="footer-copy">
+                © 2026 Md. Saiful Islam. All Rights Reserved.
+            </p>
+        </div>
     </footer>
 
 
-    <!-- JavaScript -->
-    <script src="script.js"></script>
+    <button id="scrollTop" class="scroll-top" aria-label="Scroll to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
 
+
+    <!-- ================= EMAILJS SDK ================= -->
+    <script type="text/javascript"
+            src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js">
+    </script>
+    <script>
+        // ⚠️ EmailJS init (safe error handling)
+        try {
+            if (typeof emailjs !== "undefined") {
+                emailjs.init("tC8fo6R5qtaTgv-h9");
+            }
+        } catch (e) {
+            console.warn("EmailJS init failed:", e);
+        }
+    </script>
+
+    <script src="script.js"></script>
 </body>
 
 </html>
