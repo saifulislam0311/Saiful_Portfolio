@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="100%" height="100%">
+  <defs>
+    <linearGradient id="mlViolet" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D8B4FE"/>
+      <stop offset="50%" stop-color="#A855F7"/>
+      <stop offset="100%" stop-color="#6366F1"/>
+    </linearGradient>
+    <linearGradient id="mlCyan" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#A5F3FC"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+    <filter id="mlGlow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+  </defs>
+
+  <g transform="translate(64, 64) scale(1.18) translate(-64, -64)">
+    <!-- Left Hemisphere: Organic AI Brain Folds -->
+    <g fill="none" stroke="url(#mlViolet)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M60 18C44 18 32 26 28 38C21 42 16 50 16 60C16 68 21 75 26 79C24 87 29 96 36 101C43 107 52 109 60 109"/>
+      <path d="M60 34C48 34 38 41 36 51C34 60 41 68 50 69C57 70 59 78 57 85C55 92 46 96 41 96"/>
+      <path d="M29 53C22 60 27 71 36 73"/>
+      <path d="M46 27C36 32 34 41 41 46"/>
+      <path d="M60 52C53 52 48 57 48 64"/>
+      <path d="M50 82C43 84 41 91 46 98"/>
+    </g>
+
+    <!-- Central Divider -->
+    <line x1="64" y1="16" x2="64" y2="111" stroke="#94A3B8" stroke-width="3" stroke-dasharray="4 4" opacity="0.65"/>
+
+    <!-- Right Hemisphere: Neural Network Synapses -->
+    <g stroke="url(#mlCyan)" stroke-width="2.6" opacity="0.85">
+      <line x1="68" y1="34" x2="84" y2="24"/>
+      <line x1="68" y1="34" x2="84" y2="46"/>
+      <line x1="68" y1="63" x2="84" y2="46"/>
+      <line x1="68" y1="63" x2="84" y2="72"/>
+      <line x1="68" y1="92" x2="84" y2="72"/>
+      <line x1="68" y1="92" x2="84" y2="96"/>
+
+      <line x1="84" y1="24" x2="102" y2="35"/>
+      <line x1="84" y1="46" x2="102" y2="35"/>
+      <line x1="84" y1="46" x2="102" y2="60"/>
+      <line x1="84" y1="72" x2="102" y2="60"/>
+      <line x1="84" y1="72" x2="102" y2="85"/>
+      <line x1="84" y1="96" x2="102" y2="85"/>
+
+      <line x1="102" y1="35" x2="116" y2="47"/>
+      <line x1="102" y1="60" x2="116" y2="47"/>
+      <line x1="102" y1="60" x2="116" y2="73"/>
+      <line x1="102" y1="85" x2="116" y2="73"/>
+    </g>
+
+    <!-- Neural Network Nodes -->
+    <!-- Input Layer -->
+    <circle cx="68" cy="34" r="5" fill="#D8B4FE" filter="url(#mlGlow)"/>
+    <circle cx="68" cy="63" r="5" fill="#A855F7"/>
+    <circle cx="68" cy="92" r="5" fill="#6366F1"/>
+
+    <!-- Hidden Layer 1 -->
+    <circle cx="84" cy="24" r="5" fill="#38BDF8"/>
+    <circle cx="84" cy="46" r="5.5" fill="#06B6D4" filter="url(#mlGlow)"/>
+    <circle cx="84" cy="72" r="5" fill="#38BDF8"/>
+    <circle cx="84" cy="96" r="5" fill="#0284C7"/>
+
+    <!-- Hidden Layer 2 -->
+    <circle cx="102" cy="35" r="5" fill="#67E8F9"/>
+    <circle cx="102" cy="60" r="6" fill="#22D3EE" filter="url(#mlGlow)"/>
+    <circle cx="102" cy="85" r="5" fill="#06B6D4"/>
+
+    <!-- Output Layer -->
+    <circle cx="116" cy="47" r="5.5" fill="#6EE7B7" stroke="#10B981" stroke-width="2"/>
+    <circle cx="116" cy="73" r="5.5" fill="#6EE7B7" stroke="#10B981" stroke-width="2"/>
+  </g>
+</svg>

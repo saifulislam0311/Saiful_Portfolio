@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://saiful1103.github.io/saiful_portfolio/sitemap.xml

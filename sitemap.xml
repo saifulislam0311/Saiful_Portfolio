@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://saiful1103.github.io/saiful_portfolio/</loc>
+    <lastmod>2026-10-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://saiful1103.github.io/saiful_portfolio/image/profile.jpg</image:loc>
+      <image:title>Md. Saiful Islam Profile Photo</image:title>
+      <image:caption>Md. Saiful Islam - CSE Student &amp; Aspiring Data Scientist</image:caption>
+    </image:image>
+  </url>
+</urlset>

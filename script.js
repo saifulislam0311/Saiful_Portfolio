@@ -540,7 +540,7 @@ window.addEventListener("error", function (e) {
                     const cardCategory = card.getAttribute("data-category");
 
                     if (filterValue === "all" || cardCategory === filterValue) {
-                        card.style.display = "block";
+                        card.style.display = "flex";
                         setTimeout(() => {
                             card.style.opacity = "1";
                             card.style.transform = "translateY(0)";
@@ -557,5 +557,257 @@ window.addEventListener("error", function (e) {
         });
     } catch (e) {
         console.warn("Project filter failed:", e);
+    }
+})();
+
+/* =========================================
+   12. CERTIFICATE FILTERING
+========================================= */
+(function initCertFilters() {
+    try {
+        const certFilterBtns = document.querySelectorAll(".cert-filter-btn");
+        const certCards = document.querySelectorAll(".cert-item-card");
+
+        if (!certFilterBtns.length || !certCards.length) return;
+
+        certFilterBtns.forEach(btn => {
+            btn.addEventListener("click", () => {
+                certFilterBtns.forEach(b => b.classList.remove("active"));
+                btn.classList.add("active");
+
+                const filterValue = btn.getAttribute("data-filter");
+
+                certCards.forEach(card => {
+                    const cardCategory = card.getAttribute("data-category");
+
+                    if (filterValue === "all" || cardCategory === filterValue) {
+                        card.style.display = "flex";
+                        setTimeout(() => {
+                            card.style.opacity = "1";
+                            card.style.transform = "translateY(0)";
+                        }, 50);
+                    } else {
+                        card.style.opacity = "0";
+                        card.style.transform = "translateY(15px)";
+                        setTimeout(() => {
+                            card.style.display = "none";
+                        }, 300);
+                    }
+                });
+            });
+        });
+    } catch (e) {
+        console.warn("Cert filters init error:", e);
+    }
+})();
+
+/* =========================================
+   13. SKILLS LIVE SEARCH FILTER
+========================================= */
+(function initSkillsSearch() {
+    try {
+        const searchInput = document.getElementById("skillsSearchInput");
+        const clearBtn = document.getElementById("skillsSearchClear");
+        const categoryCards = document.querySelectorAll(".skill-category-card");
+
+        if (!searchInput || !categoryCards.length) return;
+
+        function filterSkills() {
+            const query = searchInput.value.trim().toLowerCase();
+            
+            if (clearBtn) {
+                clearBtn.style.display = query ? "block" : "none";
+            }
+
+            categoryCards.forEach(card => {
+                const chips = card.querySelectorAll(".skill-chip");
+                let visibleCount = 0;
+
+                chips.forEach(chip => {
+                    const skillName = chip.querySelector(".chip-name")?.textContent.toLowerCase() || "";
+                    const skillData = (chip.getAttribute("data-skill") || "").toLowerCase();
+                    const isMatch = skillName.includes(query) || skillData.includes(query);
+
+                    if (isMatch || !query) {
+                        chip.style.display = "inline-flex";
+                        visibleCount++;
+                    } else {
+                        chip.style.display = "none";
+                    }
+                });
+
+                // Update category card visibility
+                if (visibleCount > 0 || !query) {
+                    card.style.display = "block";
+                } else {
+                    card.style.display = "none";
+                }
+            });
+        }
+
+        searchInput.addEventListener("input", filterSkills);
+
+        if (clearBtn) {
+            clearBtn.addEventListener("click", () => {
+                searchInput.value = "";
+                filterSkills();
+                searchInput.focus();
+            });
+        }
+    } catch (e) {
+        console.warn("Skills search init error:", e);
+    }
+})();
+
+/* =========================================
+   13. RESEARCH & PUBLICATIONS SEARCH & CITE
+========================================= */
+(function initPublications() {
+    try {
+        const searchInput = document.getElementById("pubSearchInput");
+        const clearBtn = document.getElementById("pubSearchClear");
+        const countSpan = document.getElementById("pubVisibleCount");
+        const emptyState = document.getElementById("pubEmptyState");
+        const resetBtn = document.getElementById("pubResetFilterBtn");
+        const cards = document.querySelectorAll(".pub-card");
+        const modal = document.getElementById("bibtexModal");
+        const modalCode = document.getElementById("bibtexContent");
+        const modalClose = document.getElementById("bibtexCloseBtn");
+        const modalCopy = document.getElementById("bibtexCopyBtn");
+
+        if (searchInput && cards.length) {
+            function filterPublications() {
+                const query = (searchInput.value || "").trim().toLowerCase();
+                let visible = 0;
+
+                if (clearBtn) {
+                    clearBtn.style.display = query ? "flex" : "none";
+                }
+
+                cards.forEach(card => {
+                    const text = card.textContent.toLowerCase();
+                    const keywords = (card.getAttribute("data-keywords") || "").toLowerCase();
+                    const publisher = (card.getAttribute("data-publisher") || "").toLowerCase();
+                    const isMatch = !query || text.includes(query) || keywords.includes(query) || publisher.includes(query);
+
+                    if (isMatch) {
+                        card.style.display = "flex";
+                        visible++;
+                    } else {
+                        card.style.display = "none";
+                    }
+                });
+
+                if (countSpan) {
+                    countSpan.textContent = visible;
+                }
+
+                if (emptyState) {
+                    emptyState.style.display = visible === 0 ? "block" : "none";
+                }
+            }
+
+            searchInput.addEventListener("input", filterPublications);
+
+            if (clearBtn) {
+                clearBtn.addEventListener("click", () => {
+                    searchInput.value = "";
+                    filterPublications();
+                    searchInput.focus();
+                });
+            }
+
+            if (resetBtn) {
+                resetBtn.addEventListener("click", () => {
+                    searchInput.value = "";
+                    filterPublications();
+                    searchInput.focus();
+                });
+            }
+        }
+
+        // BibTeX Citations Map (Portfolio Research)
+        const citations = {
+            "islam2024teacnn": `@article{islam2024teacnn,
+  author    = {Islam, Md. Saiful},
+  title     = {Deep Learning-Based Multi-Class Tea Leaf Disease Detection and Classification Using Convolutional Neural Networks},
+  journal   = {Department of Computer Science & Engineering, East West University},
+  year      = {2024},
+  note      = {Flagship Capstone Research & Applied Deep Learning Model}
+}`,
+            "islam2024benchmark": `@article{islam2024benchmark,
+  author    = {Islam, Md. Saiful},
+  title     = {Comparative Benchmark of Lightweight Neural Backbones for In-Field Crop Health Monitoring},
+  journal   = {Department of Computer Science & Engineering, East West University},
+  year      = {2024},
+  note      = {Exploratory Machine Learning Study & Edge Deployability Benchmarks}
+}`
+        };
+
+        // Open BibTeX Modal
+        document.querySelectorAll(".pub-btn-cite").forEach(btn => {
+            btn.addEventListener("click", () => {
+                const citeKey = btn.getAttribute("data-citation");
+                const bibtex = citations[citeKey] || citations["islam2024teacnn"];
+
+                if (modal && modalCode) {
+                    modalCode.textContent = bibtex;
+                    modal.style.display = "flex";
+                    modal.setAttribute("aria-hidden", "false");
+                    document.body.style.overflow = "hidden";
+                }
+            });
+        });
+
+        // Close Modal
+        function closeModal() {
+            if (modal) {
+                modal.style.display = "none";
+                modal.setAttribute("aria-hidden", "true");
+                document.body.style.overflow = "";
+            }
+        }
+
+        if (modalClose) {
+            modalClose.addEventListener("click", closeModal);
+        }
+
+        if (modal) {
+            modal.addEventListener("click", (e) => {
+                if (e.target === modal) {
+                    closeModal();
+                }
+            });
+        }
+
+        document.addEventListener("keydown", (e) => {
+            if (e.key === "Escape" && modal && modal.style.display === "flex") {
+                closeModal();
+            }
+        });
+
+        // Copy Citation
+        if (modalCopy && modalCode) {
+            modalCopy.addEventListener("click", () => {
+                const text = modalCode.textContent;
+                navigator.clipboard.writeText(text).then(() => {
+                    const originalHtml = modalCopy.innerHTML;
+                    modalCopy.innerHTML = '<i class="fas fa-check"></i> Copied to Clipboard!';
+                    modalCopy.style.background = "linear-gradient(135deg, #10b981 0%, #059669 100%)";
+                    setTimeout(() => {
+                        modalCopy.innerHTML = originalHtml;
+                        modalCopy.style.background = "";
+                    }, 2200);
+                }).catch(() => {
+                    modalCopy.innerHTML = '<i class="fas fa-exclamation-triangle"></i> Failed to copy';
+                    setTimeout(() => {
+                        modalCopy.innerHTML = '<i class="fas fa-copy"></i> Copy to Clipboard';
+                    }, 2000);
+                });
+            });
+        }
+
+    } catch (e) {
+        console.warn("Publications init error:", e);
     }
 })();
